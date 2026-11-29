@@ -1,3 +1,13 @@
+<p align="center">
+  <img src="https://img.shields.io/badge/Fork-SwimCore-1E90FF?style=for-the-badge&logo=github&logoColor=white" alt="Fork"/>
+  <img src="https://img.shields.io/badge/Database-Not%20Required-0077B6?style=for-the-badge&logo=databricks&logoColor=white" alt="No Database"/>
+  <img src="https://img.shields.io/badge/NEW-Cosmetics-00B4D8?style=for-the-badge&logo=sparkles&logoColor=white" alt="More Cosmetics"/>
+  <img src="https://img.shields.io/badge/PocketMine-5-023E8A?style=for-the-badge&logo=php&logoColor=white" alt="PocketMine 5"/>
+</p>
+
+> [!NOTE]
+> **This is a fork of [SwimCore](https://github.com/Swedeachu/SwimCore) that works without a database.** It also adds a couple of features on top of the original, including more cosmetics and a decluttered UI.
+
 <img src="https://github.com/Swedeachu/SwimCore/assets/63020914/03216eac-2573-4d6c-850a-4a6c418262f4" width="50%" alt="swimcore"/>
 
 # SwimCore: The engine of swim.gg
@@ -43,47 +53,6 @@ projects:
 - Both the `savedWorlds` and `worlds` directories must have a world named `hub` to use as the default hub world.
 
 ![worlds](https://github.com/Swedeachu/SwimCore/assets/63020914/1aa5b2ad-af42-4629-b6b2-cdd6f1e1b462)
-
----
-
-## Database Setup
-
-- **Database Type**: SwimCore uses MariaDB with MySQL syntax.
-- **Required**: A database connection must be established for the server to run properly.
-- If you have no database, you can modify the code to not call the load and save component functions in the `SwimPlayer` class
-- Slight caveat, the yaml files in config and local database are formatted a bit different, local database wants things wrapped in quotes for each field.
-
-### Configuration:
-
-1. **config.yml:**
-```yaml
----
-database:
-  host: # IP address of the database
-  username: 
-  password: 
-  schema: 
-  port: 3306
-  workerLimit: 2
-motds: # List of MOTDs to cycle through in the client's UI
-- §bSWIM.GG
-- §9SCRIMS
-...
-```
-
-2. **localDatabase.yml (For development environments):**
-```yaml
-database:
-  main:
-    host: "127.0.0.1"
-    username: "root"
-    password: 
-    schema: 
-    port: 3306
-  worker-limit: 2
-```
-
-![image](https://github.com/Swedeachu/SwimCore/assets/63020914/82a8a1fd-ba4a-4cd2-bd1a-0ff66beb3928)
 
 ---
 
