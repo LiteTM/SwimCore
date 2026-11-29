@@ -1,0 +1,4 @@
+projects:
+  swim:
+    path: ""
+    compressBuilds: false
