@@ -1,0 +1,26 @@
+{
+  "HubTest": {
+    "spawnPoint1": {
+      "x": 102,
+      "y": 51,
+      "z": 52
+    },
+    "spawnPoint2": {
+      "x": 102,
+      "y": 51,
+      "z": 60
+    }
+  },
+  "HubTest2": {
+    "spawnPoint1": {
+      "x": 102,
+      "y": 51,
+      "z": 52
+    },
+    "spawnPoint2": {
+      "x": 102,
+      "y": 51,
+      "z": 60
+    }
+  }
+}
